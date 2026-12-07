@@ -1,0 +1,25 @@
+# depslib dependency file v1.0
+1796182226 source:c:\users\lenovo\kuliah\praktikum std\tubes\bst.cpp
+	"BST.h"
+
+1796182226 c:\users\lenovo\kuliah\praktikum std\tubes\bst.h
+	<iostream>
+
+1796182604 source:c:\users\lenovo\kuliah\praktikum std\tubes\kurir.cpp
+	"KURIR.h"
+
+1796182604 c:\users\lenovo\kuliah\praktikum std\tubes\kurir.h
+	<iostream>
+
+1796182604 source:c:\users\lenovo\kuliah\praktikum std\tubes\main.cpp
+	<iostream>
+	"KURIR.h"
+	"PAKET.h"
+	"BST.h"
+
+1796182604 c:\users\lenovo\kuliah\praktikum std\tubes\paket.h
+	"KURIR.h"
+
+1796182604 source:c:\users\lenovo\kuliah\praktikum std\tubes\paket.cpp
+	"PAKET.h"
+
